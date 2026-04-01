@@ -12,10 +12,10 @@ Users can:
 ## How to run
 
 ### 1.Clone the repository
-git clone
+git clone https://github.com/Nancia2026/Python-Flask.git
 
 ### 2.Go into the project folder
-cd 
+cd Python-Flask.git
 
 ### 3.Install dependencies
 pip install flask
